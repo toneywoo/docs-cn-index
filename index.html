@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>本地推理项目中文文档译本（docs-cn）</title>
+<meta name="description" content="跟踪并翻译五个活跃的本地推理相关项目：basalt、llama-swap、llama.cpp、Strata、Magnitude。译文在各项目 fork 的 cn 分支 docs-cn/ 目录。">
+<style>
+  :root {
+    --bg: #ffffff; --fg: #1a1a2e; --muted: #5c6270; --card: #f6f7f9;
+    --border: #e3e5e9; --accent: #2f5fd0; --tag-bg: #eaf0fb; --tag-fg: #2f5fd0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14161a; --fg: #e8eaf0; --muted: #9aa1ad; --card: #1d2026;
+      --border: #2c313a; --accent: #7aa2f7; --tag-bg: #232c3d; --tag-fg: #7aa2f7;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans CJK SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    line-height: 1.7;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 40px 20px 60px; }
+  header h1 { font-size: 1.7em; margin: 0 0 6px; }
+  header p.sub { color: var(--muted); margin: 0 0 28px; }
+  h2 { font-size: 1.2em; margin: 36px 0 12px; border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  ul.methods { padding-left: 1.3em; margin: 8px 0; }
+  ul.methods li { margin: 4px 0; }
+  .card {
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 10px; padding: 18px 20px; margin: 14px 0;
+  }
+  .card h3 { margin: 0 0 4px; font-size: 1.1em; }
+  .card h3 .license { font-weight: normal; }
+  .card p { margin: 6px 0; }
+  .meta { color: var(--muted); font-size: 0.92em; }
+  .tag {
+    display: inline-block; background: var(--tag-bg); color: var(--tag-fg);
+    border-radius: 6px; padding: 1px 8px; font-size: 0.85em; margin-right: 6px;
+  }
+  .links { margin-top: 8px; }
+  .links a { margin-right: 14px; white-space: nowrap; }
+  footer { margin-top: 44px; color: var(--muted); font-size: 0.9em; border-top: 1px solid var(--border); padding-top: 16px; }
+  code { background: var(--card); border: 1px solid var(--border); border-radius: 4px; padding: 0 5px; font-size: 0.92em; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>本地推理项目中文文档译本</h1>
+  <p class="sub">我们长期跟踪五个活跃的本地推理 / GPU 推理相关项目，把它们的用户文档翻译成中文。译文不改动上游任何文件，全部放在各 fork 的 <code>cn</code> 分支 <code>docs-cn/</code> 目录里，随上游进展持续同步。</p>
+</header>
+
+<section>
+  <h2>我们在做什么</h2>
+  <ul class="methods">
+    <li><strong>跟踪上游</strong>：定期核对五个项目的上游仓库活跃度与 <code>docs/</code> 改动；上游极活跃，文档改动相对代码滞后，变动才重译。</li>
+    <li><strong>fork + cn 分支 + 镜像树</strong>：每个项目一个 fork；<code>cn</code> 分支上的 <code>docs-cn/</code> 一比一镜像上游文档树，上游原文永远不动，合并上游时冲突面最小。</li>
+    <li><strong>可追溯</strong>：每篇译文头部一行元信息（译自原文路径｜基线 commit｜翻译日期｜索引），术语全书统一（各项目附 <code>glossary.md</code> 术语表与 <code>INDEX.md</code> 索引）。</li>
+    <li><strong>质量保证</strong>：代码块与命令原样保留；全树相对链接与标题锚点脚本校验；残留英文逐篇人工复核。</li>
+    <li><strong>同步机制</strong>：各 <code>cn</code> 分支带手动 <code>sync-cn</code> GitHub Actions 工作流，一键报告上游文档改动并合并；重译在本地完成。</li>
+  </ul>
+</section>
+
+<section>
+  <h2>项目与译文入口</h2>
+
+  <div class="card">
+    <h3><a href="https://github.com/jesdga95/basalt">basalt</a> <span class="license meta">· <a href="https://github.com/jesdga95/basalt">上游</a> · MIT · 6.4k stars</span></h3>
+    <p class="meta">面向 NVIDIA Blackwell 优化的本地推理引擎（Python/CUDA）。上游极活跃，约 125 提交/天。</p>
+    <p><span class="tag">docs-cn/ 共 62 篇</span><span class="tag">最新基线 5da1a5ff5 · 2026-12-13 第四次同步</span></p>
+    <p class="links">
+      <a href="https://github.com/toneywoo/basalt/tree/cn/docs-cn">📖 中文译文（cn 分支）</a>
+      <a href="https://github.com/toneywoo/basalt/blob/cn/docs-cn/INDEX.md">索引与约定</a>
+      <a href="https://github.com/toneywoo/basalt">fork</a>
+    </p>
+  </div>
+
+  <div class="card">
+    <h3><a href="https://github.com/mostlygeek/llama-swap">llama-swap</a> <span class="license meta">· <a href="https://github.com/mostlygeek/llama-swap">上游</a> · MIT · 6.5k stars</span></h3>
+    <p class="meta">本地 AI 服务器的可靠模型切换器。每日发版。</p>
+    <p><span class="tag">docs-cn/ 共 44 个文件（42 篇译文）</span><span class="tag">最新基线 55665a2 · 2026-12-13 已同步</span></p>
+    <p class="links">
+      <a href="https://github.com/toneywoo/llama-swap/tree/cn/docs-cn">📖 中文译文（cn 分支）</a>
+      <a href="https://github.com/toneywoo/llama-swap/blob/cn/docs-cn/INDEX.md">索引与约定</a>
+      <a href="https://github.com/toneywoo/llama-swap">fork</a>
+    </p>
+  </div>
+
+  <div class="card">
+    <h3><a href="https://github.com/ggml-org/llama.cpp">llama.cpp</a> <span class="license meta">· <a href="https://github.com/ggml-org/llama.cpp">上游</a> · MIT · 139k stars</span></h3>
+    <p class="meta">C/C++ LLM 推理的事实标准。上游极活跃（约 29 提交/天、每日 release），但用户文档长期稳定。</p>
+    <p><span class="tag">docs-cn/ 共 19 个文件（17 篇译文）</span><span class="tag">基线 65c49a2 · 上游 docs/ 此后零变动</span></p>
+    <p class="links">
+      <a href="https://github.com/toneywoo/llama.cpp/tree/cn/docs-cn">📖 中文译文（cn 分支）</a>
+      <a href="https://github.com/toneywoo/llama.cpp/blob/cn/docs-cn/INDEX.md">索引与约定</a>
+      <a href="https://github.com/toneywoo/llama.cpp">fork</a>
+    </p>
+  </div>
+
+  <div class="card">
+    <h3><a href="https://github.com/Niko1221/Strata">Strata</a> <span class="license meta">· <a href="https://github.com/Niko1221/Strata">上游</a> · MIT · 61k stars</span></h3>
+    <p class="meta">让大模型跑在任意消费级硬件上的推理栈（llama.cpp 系）。历史上游极活跃，main 自 2026-12-09 起停更。</p>
+    <p><span class="tag">docs-cn/ 共 53 篇（面向用户文档全译）</span><span class="tag">基线 7db5058 · 与上游一致</span></p>
+    <p class="links">
+      <a href="https://github.com/toneywoo/Strata/tree/cn/docs-cn">📖 中文译文（cn 分支）</a>
+      <a href="https://github.com/toneywoo/Strata/blob/cn/docs-cn/INDEX.md">索引与约定</a>
+      <a href="https://github.com/toneywoo/Strata">fork</a>
+    </p>
+  </div>
+
+  <div class="card">
+    <h3><a href="https://github.com/magnitudedev/magnitude">Magnitude</a> <span class="license meta">· <a href="https://github.com/magnitudedev/magnitude">上游</a> · Apache-2.0 · 18.2k stars</span></h3>
+    <p class="meta">开源推理引擎：把模型铺在 GPU / 内存 / SSD 三层介质上，YC S25。上游极活跃，发布常一天数版。</p>
+    <p><span class="tag">docs-cn/ 共 30 个文件（28 篇译文，首批全译完成）</span><span class="tag">基线 6e51686 · 2026-12-13</span></p>
+    <p class="links">
+      <a href="https://github.com/toneywoo/magnitude/tree/cn/docs-cn">📖 中文译文（cn 分支）</a>
+      <a href="https://github.com/toneywoo/magnitude/blob/cn/docs-cn/INDEX.md">索引与约定</a>
+      <a href="https://github.com/toneywoo/magnitude">fork</a>
+    </p>
+    <p class="meta">注：Magnitude 的文档是 Mintlify 的 <code>.mdx</code> 格式（含交互组件），GitHub 上会显示为源码视图；正文中文内容可直接阅读，完整渲染效果以上游 <a href="https://docs.magnitude.dev">docs.magnitude.dev</a> 的英文版为准。</p>
+  </div>
+</section>
+
+<section>
+  <h2>阅读建议</h2>
+  <ul class="methods">
+    <li>每个项目的 <code>docs-cn/INDEX.md</code> 说明该译本的镜像规则、跳过清单、术语表与同步历史，适合先读。</li>
+    <li>译文头部的基线 commit 之后的上游改动不会自动反映；以 INDEX 中记录的同步历史为准。</li>
+    <li>译文均为衍生翻译作品，版权归原作者所有，遵循各项目开源许可（MIT / Apache-2.0）；发现错译欢迎到对应 fork 提 issue。</li>
+  </ul>
+</section>
+
+<footer>
+  <p>维护者：<a href="https://github.com/toneywoo">toneywoo</a> · 页面最后更新：2026-12-13 · 本仓库仅含此介绍页，译文分布在上述各 fork 的 cn 分支。</p>
+</footer>
+
+</div>
+</body>
+</html>
