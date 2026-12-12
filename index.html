@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>本地推理项目中文文档译本（docs-cn）</title>
-<meta name="description" content="跟踪并翻译五个活跃的本地推理相关项目：basalt、llama-swap、llama.cpp、Strata、Magnitude。译文在各项目 fork 的 cn 分支 docs-cn/ 目录。">
+<meta name="description" content="跟踪六个活跃的本地推理相关项目：basalt、llama-swap、llama.cpp、Strata、Magnitude（均已翻译），以及 llm.asm（仅跟踪）。译文在各项目 fork 的 cn 分支 docs-cn/ 目录。">
 <style>
   :root {
     --bg: #ffffff; --fg: #1a1a2e; --muted: #5c6270; --card: #f6f7f9;
@@ -53,7 +53,7 @@
 
 <header>
   <h1>本地推理项目中文文档译本</h1>
-  <p class="sub">我们长期跟踪五个活跃的本地推理 / GPU 推理相关项目，把它们的用户文档翻译成中文。译文不改动上游任何文件，全部放在各 fork 的 <code>cn</code> 分支 <code>docs-cn/</code> 目录里，随上游进展持续同步。</p>
+  <p class="sub">我们长期跟踪六个活跃的本地推理 / GPU 推理相关项目，其中五个已把用户文档翻译成中文；译文不改动上游任何文件，全部放在各 fork 的 <code>cn</code> 分支 <code>docs-cn/</code> 目录里，随上游进展持续同步。另有一个项目（llm.asm）仅跟踪进展、暂不翻译。</p>
 </header>
 
 <section>
@@ -125,12 +125,21 @@
     </p>
     <p class="meta">注：Magnitude 的文档是 Mintlify 的 <code>.mdx</code> 格式（含交互组件），GitHub 上会显示为源码视图；正文中文内容可直接阅读，完整渲染效果以上游 <a href="https://docs.magnitude.dev">docs.magnitude.dev</a> 的英文版为准。</p>
   </div>
+
+  <div class="card">
+    <h3><a href="https://github.com/alesha-pro/llm.asm">llm.asm</a> <span class="license meta">· <a href="https://github.com/alesha-pro/llm.asm">上游</a> · MIT · 7.1k stars</span> <span class="tag">仅跟踪 · 未翻译</span></h3>
+    <p class="meta">2026-11-25 创建即爆红的纯汇编项目：UEFI Ring-0 裸机「AI 操作系统」，零 Linux / CUDA / 驱动 / libc，纯 x86-64 NASM + 手汇编 Ampere SASS；自称单张 RTX 3090 跑 Qwen4-35B-A3B（150 tok/s、64K 上下文、22GB 显存），内置 Tiny C 编译器让模型实时写码热重载。另有 7 个模块（纯汇编 CPU 推理、裸机 OS、训练器、hypervisor、eBPF 守卫等）。所有性能数字为 repo 自称、无第三方验证；文档以性能表与模块 README 为主、日更且无稳定结构，故只跟踪进展、不做翻译。</p>
+    <p><span class="tag">2026-12-13 首次观察</span><span class="tag">无 release · 滚动开发</span></p>
+    <p class="links">
+      <a href="https://github.com/alesha-pro/llm.asm">📖 上游仓库</a>
+    </p>
+  </div>
 </section>
 
 <section>
   <h2>阅读建议</h2>
   <ul class="methods">
-    <li>每个项目的 <code>docs-cn/INDEX.md</code> 说明该译本的镜像规则、跳过清单、术语表与同步历史，适合先读。</li>
+    <li>五个已译项目各自的 <code>docs-cn/INDEX.md</code> 说明该译本的镜像规则、跳过清单、术语表与同步历史，适合先读。</li>
     <li>译文头部的基线 commit 之后的上游改动不会自动反映；以 INDEX 中记录的同步历史为准。</li>
     <li>译文均为衍生翻译作品，版权归原作者所有，遵循各项目开源许可（MIT / Apache-2.0）；发现错译欢迎到对应 fork 提 issue。</li>
   </ul>
