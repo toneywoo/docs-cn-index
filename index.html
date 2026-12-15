@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>本地推理项目中文文档译本（docs-cn）</title>
-<meta name="description" content="跟踪六个活跃的本地推理相关项目：basalt、llama-swap、llama.cpp、Strata、Magnitude（均已翻译），以及 llm.asm（仅跟踪）。译文在各项目 fork 的 cn 分支 docs-cn/ 目录。">
+<meta name="description" content="跟踪七个活跃的本地推理与硬件工具相关项目：basalt、llama-swap、llama.cpp、Strata、Magnitude、IMSProg（均已翻译），以及 llm.asm（仅跟踪）。译文在各项目 fork 的 cn 分支 docs-cn/ 目录。">
 <style>
   :root {
     --bg: #ffffff; --fg: #1a1a2e; --muted: #5c6270; --card: #f6f7f9;
@@ -53,13 +53,13 @@
 
 <header>
   <h1>本地推理项目中文文档译本</h1>
-  <p class="sub">我们长期跟踪六个活跃的本地推理 / GPU 推理相关项目，其中五个已把用户文档翻译成中文；另收录一个非推理项目（Armbian 官方文档，181 篇全译）。译文不改动上游任何文件，全部放在各 fork 的 <code>cn</code> 分支 <code>docs-cn/</code> 目录里，随上游进展持续同步。还有一个项目（llm.asm）仅跟踪进展、暂不翻译。</p>
+  <p class="sub">我们长期跟踪七个活跃的本地推理 / GPU 推理与硬件工具相关项目，其中六个已把文档翻译成中文（最新收录芯片编程器 IMSProg）；另收录一个非推理项目（Armbian 官方文档，181 篇全译）。译文不改动上游任何文件，全部放在各 fork 的 <code>cn</code> 分支 <code>docs-cn/</code> 目录里，随上游进展持续同步。还有一个项目（llm.asm）仅跟踪进展、暂不翻译。</p>
 </header>
 
 <section>
   <h2>我们在做什么</h2>
   <ul class="methods">
-    <li><strong>跟踪上游</strong>：定期核对五个项目的上游仓库活跃度与 <code>docs/</code> 改动；上游极活跃，文档改动相对代码滞后，变动才重译。</li>
+    <li><strong>跟踪上游</strong>：定期核对各项目的上游仓库活跃度与文档改动；上游极活跃，文档改动相对代码滞后，变动才重译。</li>
     <li><strong>fork + cn 分支 + 镜像树</strong>：每个项目一个 fork；<code>cn</code> 分支上的 <code>docs-cn/</code> 一比一镜像上游文档树，上游原文永远不动，合并上游时冲突面最小。</li>
     <li><strong>可追溯</strong>：每篇译文头部一行元信息（译自原文路径｜基线 commit｜翻译日期｜索引），术语全书统一（各项目附 <code>glossary.md</code> 术语表与 <code>INDEX.md</code> 索引）。</li>
     <li><strong>质量保证</strong>：代码块与命令原样保留；全树相对链接与标题锚点脚本校验；残留英文逐篇人工复核。</li>
@@ -139,6 +139,18 @@
   </div>
 
   <div class="card">
+    <h3><a href="https://github.com/bigbigmdm/IMSProg">IMSProg</a> <span class="license meta">· <a href="https://github.com/bigbigmdm/IMSProg">上游</a> · GPL-3.0 · 757 stars</span></h3>
+    <p class="meta">基于 QT 的 GUI 芯片编程器：用 CH341a / CH347t / FT232h 设备读写 I2C、MicroWire 与 SPI EEPROM/Flash 芯片，含编程器、数据库编辑器与在线更新器三个模块。近期上游对编程器硬件（CH347T、FT232H v1.2）与新芯片（NOR/NAND Flash、FeRAM、备用区）的支持增长很快。</p>
+    <p><span class="tag">docs-cn/ 共 7 个文件全译</span><span class="tag">基线 75490bda · 2026-12-15 首批</span></p>
+    <p class="links">
+      <a href="https://github.com/toneywoo/IMSProg/tree/cn/docs-cn">📖 中文译文（cn 分支）</a>
+      <a href="https://github.com/toneywoo/IMSProg/blob/cn/docs-cn/INDEX.md">索引与约定</a>
+      <a href="https://github.com/toneywoo/IMSProg">fork</a>
+    </p>
+    <p class="meta">注：上游无独立 docs/，文档为仓库根 README、ChangeLog 与 3 篇 man 页（.1.gz 译为 markdown，属补充翻译）；芯片清单的型号与厂商名原样保留，UI 术语对齐上游 zh_CN 译名。</p>
+  </div>
+
+  <div class="card">
     <h3><a href="https://github.com/alesha-pro/llm.asm">llm.asm</a> <span class="license meta">· <a href="https://github.com/alesha-pro/llm.asm">上游</a> · MIT · 7.1k stars</span> <span class="tag">仅跟踪 · 未翻译</span></h3>
     <p class="meta">2026-11-25 创建即爆红的纯汇编项目：UEFI Ring-0 裸机「AI 操作系统」，零 Linux / CUDA / 驱动 / libc，纯 x86-64 NASM + 手汇编 Ampere SASS；自称单张 RTX 3090 跑 Qwen4-35B-A3B（150 tok/s、64K 上下文、22GB 显存），内置 Tiny C 编译器让模型实时写码热重载。另有 7 个模块（纯汇编 CPU 推理、裸机 OS、训练器、hypervisor、eBPF 守卫等）。所有性能数字为 repo 自称、无第三方验证；文档以性能表与模块 README 为主、日更且无稳定结构，故只跟踪进展、不做翻译。</p>
     <p><span class="tag">2026-12-13 首次观察</span><span class="tag">无 release · 滚动开发</span></p>
@@ -153,7 +165,7 @@
   <ul class="methods">
     <li>各已译项目各自的 <code>docs-cn/INDEX.md</code> 说明该译本的镜像规则、跳过清单、术语表与同步历史，适合先读。</li>
     <li>译文头部的基线 commit 之后的上游改动不会自动反映；以 INDEX 中记录的同步历史为准。</li>
-    <li>译文均为衍生翻译作品，版权归原作者所有，遵循各项目开源许可（MIT / Apache-2.0）；发现错译欢迎到对应 fork 提 issue。</li>
+    <li>译文均为衍生翻译作品，版权归原作者所有，遵循各项目开源许可（MIT / Apache-2.0 / GPL-3.0）；发现错译欢迎到对应 fork 提 issue。</li>
   </ul>
 </section>
 
