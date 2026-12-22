@@ -21,3 +21,9 @@
 在线预览：<https://toneywoo.github.io/docs-cn-index/>
 
 本仓库只有介绍页（`index.html`），不含译文；译文与同步机制见各 fork。
+
+## 许可
+
+本仓库的索引页（`index.html` 与本 README）自 2026-12-22 起依 **AI Copyleft Public License 0.1（草案）** 发布，全文见 [`LICENSE`](LICENSE)（中文文本为准，英文参考译本见 [`LICENSE.en.md`](LICENSE.en.md)）。
+
+本协议不溯及既往（第 2.5 条）。本仓库不含译文；各上游项目及其译文 fork 仍适用其各自原有的许可与安排。
