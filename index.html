@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>本地推理项目中文文档译本（docs-cn）</title>
-<meta name="description" content="跟踪七个活跃的本地推理与硬件工具相关项目：basalt、llama-swap、llama.cpp、Strata、Magnitude、IMSProg（均已翻译），以及 llm.asm（仅跟踪）。译文在各项目 fork 的 cn 分支 docs-cn/ 目录。">
+<meta name="description" content="跟踪七个活跃的本地推理与硬件工具相关项目：basalt、llama-swap、llama.cpp、Strata、Magnitude、IMSProg（均已翻译），以及 llm.asm（仅跟踪）。译文在各项目 fork 的 cn 分支 docs-cn/ 目录（IMSProg 已被上游收编为 docs/i18n/zh_CN/）。">
 <style>
   :root {
     --bg: #ffffff; --fg: #1a1a2e; --muted: #5c6270; --card: #f6f7f9;
@@ -53,7 +53,7 @@
 
 <header>
   <h1>本地推理项目中文文档译本</h1>
-  <p class="sub">我们长期跟踪七个活跃的本地推理 / GPU 推理与硬件工具相关项目，其中六个已把文档翻译成中文（最新收录芯片编程器 IMSProg）；另收录一个非推理项目（Armbian 官方文档，181 篇全译）。译文不改动上游任何文件，全部放在各 fork 的 <code>cn</code> 分支 <code>docs-cn/</code> 目录里，随上游进展持续同步。还有一个项目（llm.asm）仅跟踪进展、暂不翻译。</p>
+  <p class="sub">我们长期跟踪七个活跃的本地推理 / GPU 推理与硬件工具相关项目，其中六个已把文档翻译成中文（最新收录芯片编程器 IMSProg）；另收录一个非推理项目（Armbian 官方文档，181 篇全译）。译文不改动上游任何文件，全部放在各 fork 的 <code>cn</code> 分支 <code>docs-cn/</code> 目录里，随上游进展持续同步（IMSProg 例外：其译文已被上游收编为 <code>docs/i18n/zh_CN/</code>，改为跟踪上游并提交改进 PR 的模式）。还有一个项目（llm.asm）仅跟踪进展、暂不翻译。</p>
 </header>
 
 <section>
@@ -141,13 +141,13 @@
   <div class="card">
     <h3><a href="https://github.com/bigbigmdm/IMSProg">IMSProg</a> <span class="license meta">· <a href="https://github.com/bigbigmdm/IMSProg">上游</a> · GPL-3.0 · 757 stars</span></h3>
     <p class="meta">基于 QT 的 GUI 芯片编程器：用 CH341a / CH347t / FT232h 设备读写 I2C、MicroWire 与 SPI EEPROM/Flash 芯片，含编程器、数据库编辑器与在线更新器三个模块。近期上游对编程器硬件（CH347T、FT232H v1.2）与新芯片（NOR/NAND Flash、FeRAM、备用区）的支持增长很快。</p>
-    <p><span class="tag">docs-cn/ 共 7 个文件全译</span><span class="tag">已合并入上游 main（PR #286 · 1c80a20 · 2026-12-15）</span></p>
+    <p><span class="tag">译文已收编入上游 docs/i18n/zh_CN/（7 篇 + 图片）</span><span class="tag">2026-12-15 PR #286 合并 · 12-18 维护者重组为 i18n 目录并配齐图片</span></p>
     <p class="links">
-      <a href="https://github.com/toneywoo/IMSProg/tree/cn/docs-cn">📖 中文译文（cn 分支）</a>
-      <a href="https://github.com/toneywoo/IMSProg/blob/cn/docs-cn/INDEX.md">索引与约定</a>
-      <a href="https://github.com/toneywoo/IMSProg">fork</a>
+      <a href="https://github.com/bigbigmdm/IMSProg/tree/main/docs/i18n/zh_CN">📖 中文译文（上游 zh_CN）</a>
+      <a href="https://github.com/bigbigmdm/IMSProg/blob/main/docs/i18n/zh_CN/INDEX.md">索引与约定</a>
+      <a href="https://github.com/toneywoo/IMSProg">fork（跟踪 main）</a>
     </p>
-    <p class="meta">注：上游无独立 docs/，文档为仓库根 README、ChangeLog 与 3 篇 man 页（.1.gz 译为 markdown，属补充翻译）；芯片清单的型号与厂商名原样保留，UI 术语对齐上游 zh_CN 译名。</p>
+    <p class="meta">注：原 fork cn 分支 docs-cn/ 镜像模式已退役（2026-12-24 起）：译文成为上游 docs/i18n/zh_CN/ 的一部分（内容与原译文一致，仅链接被维护者改为根绝对路径、补配图），后续以「跟踪上游 zh_CN、向上游提改进 PR」模式维护；中文界面截图 PR 仍挂起（等编程器硬件）。芯片清单的型号与厂商名原样保留，UI 术语与上游 ru_RU/zh_CN 译名对齐。</p>
   </div>
 
   <div class="card">
