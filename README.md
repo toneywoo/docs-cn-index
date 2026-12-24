@@ -24,6 +24,6 @@
 
 ## 许可
 
-本仓库的索引页（`index.html` 与本 README）自 2026-12-25 起依 **AI Copyleft Public License 0.3（草案）** 发布，全文见 [`LICENSE.zh.md`](LICENSE.zh.md)（中文文本为授权文本，英文对照见 [`LICENSE.en.md`](LICENSE.en.md)）。
+本仓库的索引页（`index.html` 与本 README）自 2026-12-25 起依 **AI Copyleft Public License 0.3（草案）** 发布，条款文本见 [`LICENSE`](LICENSE) 所指的 AICPL 0.3（草案）固定版本链接（中文文本为授权文本，英文文本为对照）。
 
 本仓库不含译文；各上游项目及其译文 fork 仍适用其各自原有的许可与安排。
