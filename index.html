@@ -73,7 +73,7 @@
   <div class="card">
     <h3><a href="https://github.com/jesdga95/basalt">basalt</a> <span class="license meta">· <a href="https://github.com/jesdga95/basalt">上游</a> · MIT · 6.4k stars</span></h3>
     <p class="meta">面向 NVIDIA Blackwell 优化的本地推理引擎（Python/CUDA）。上游极活跃，约 125 提交/天。</p>
-    <p><span class="tag">docs-cn/ 共 80 篇</span><span class="tag">最新基线 7f3f2584a · 2026-12-30 第二十次同步（185 提交，重译 20 篇：api（timings 位置、custom_tool_call 重放与 tool_search、finish_reason 检查）、batching（四槽 8 行/三槽 10 行段、kDropRefusedAfterBusy）、continuous、community（ple_io）、diagnostics（--concurrency N）、gpus、configuration index（route-tail-skip Qwen4-35B-A3B 1-7）、models、model-file ×2、models ×6、precision ×3（含 mistral5 新节"更窄的 TP 线路负载"）、running；token 审计约 70 token 全落地；v0.12.0 仍为最新发布，用户 PR #2903 版本徽标已被上游合并）</span></p>
+    <p><span class="tag">docs-cn/ 共 80 篇</span><span class="tag">最新基线 9aa42c609 · 2026-12-30 第二十一次同步（21 提交，重译 5 篇：configuration/diagnostics（Qwen4 --profile GPU 阶段报告新段：waitB/PCIe stage/PCIe grp）、models/deepseek41（--reproducible 外小行规则跳过已在复制的专家句）、models/museglimmer（分块至多 4,096（或 2,048）与 --kv-resident auto 启动分块 bullet）、models/qwen38-flash-next（磁盘对话属保存它的切割点句）、precision/deepseek41（固定上限例外：带副卡 512 token 拆分读取不给 CPU 行、对父构建对比实测）；token 审计 17 token 全落地；v0.12.0 仍为最新发布，用户 PR #2903 版本徽标已被上游合并）</span></p>
     <p class="links">
       <a href="https://github.com/toneywoo/basalt/tree/cn/docs-cn">📖 中文译文（cn 分支）</a>
       <a href="https://github.com/toneywoo/basalt/blob/cn/docs-cn/INDEX.md">索引与约定</a>
@@ -84,7 +84,7 @@
   <div class="card">
     <h3><a href="https://github.com/mostlygeek/llama-swap">llama-swap</a> <span class="license meta">· <a href="https://github.com/mostlygeek/llama-swap">上游</a> · MIT · 6.5k stars</span></h3>
     <p class="meta">本地 AI 服务器的可靠模型切换器。每日发版。</p>
-    <p><span class="tag">docs-cn/ 共 45 个文件（43 篇译文）</span><span class="tag">最新基线 3543ad9 · 2026-12-30 第二次同步（v287 发布，上游 4 提交，重译 1 篇 guides/upstreams/comfyui.md——concurrencyLimit 语义段改写；分支已对齐至 3543ad9）</span></p>
+    <p><span class="tag">docs-cn/ 共 45 个文件（43 篇译文）</span><span class="tag">最新基线 2f6b676 · 2026-12-30 第三次同步（上游 2 提交：playground 长下拉滚动与 LoRA 搜索 #1580、流式读取 token usage #1581；文档变动仅 development/upstream-compat.md 属跳过清单，无重译；分支已对齐至 2f6b676）</span></p>
     <p class="links">
       <a href="https://github.com/toneywoo/llama-swap/tree/cn/docs-cn">📖 中文译文（cn 分支）</a>
       <a href="https://github.com/toneywoo/llama-swap/blob/cn/docs-cn/INDEX.md">索引与约定</a>
@@ -95,7 +95,7 @@
   <div class="card">
     <h3><a href="https://github.com/ggml-org/llama.cpp">llama.cpp</a> <span class="license meta">· <a href="https://github.com/ggml-org/llama.cpp">上游</a> · MIT · 139k stars</span></h3>
     <p class="meta">C/C++ LLM 推理的事实标准。上游极活跃（约 29 提交/天、每日 release），但用户文档长期稳定。</p>
-    <p><span class="tag">docs-cn/ 共 19 个文件（17 篇译文）</span><span class="tag">基线 533fce6 · 2026-12-30 第十四次同步（7 提交，重译 1 篇 build.md——HRX 节构建要求改写（Windows 主机需 CMake 4.2+、其他主机 3.26+））</span></p>
+    <p><span class="tag">docs-cn/ 共 19 个文件（17 篇译文）</span><span class="tag">基线 f72d445ad · 2026-12-30 第十五次同步（7 提交，文档变动仅 backend/OPENVINO.md（随 openvino 修复与性能改进 #36281）属跳过清单，无重译）</span></p>
     <p class="links">
       <a href="https://github.com/toneywoo/llama.cpp/tree/cn/docs-cn">📖 中文译文（cn 分支）</a>
       <a href="https://github.com/toneywoo/llama.cpp/blob/cn/docs-cn/INDEX.md">索引与约定</a>
