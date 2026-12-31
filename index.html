@@ -73,7 +73,7 @@
   <div class="card">
     <h3><a href="https://github.com/jesdga95/basalt">basalt</a> <span class="license meta">· <a href="https://github.com/jesdga95/basalt">上游</a> · MIT · 6.4k stars</span></h3>
     <p class="meta">面向 NVIDIA Blackwell 优化的本地推理引擎（Python/CUDA）。上游极活跃，约 125 提交/天。</p>
-    <p><span class="tag">docs-cn/ 共 80 篇</span><span class="tag">最新基线 9aa42c609 · 2026-12-30 第二十一次同步（21 提交，重译 5 篇：configuration/diagnostics（Qwen4 --profile GPU 阶段报告新段：waitB/PCIe stage/PCIe grp）、models/deepseek41（--reproducible 外小行规则跳过已在复制的专家句）、models/museglimmer（分块至多 4,096（或 2,048）与 --kv-resident auto 启动分块 bullet）、models/qwen38-flash-next（磁盘对话属保存它的切割点句）、precision/deepseek41（固定上限例外：带副卡 512 token 拆分读取不给 CPU 行、对父构建对比实测）；token 审计 17 token 全落地；v0.12.0 仍为最新发布，用户 PR #2903 版本徽标已被上游合并）</span></p>
+    <p><span class="tag">docs-cn/ 共 80 篇</span><span class="tag">最新基线 c3500f696 · 2026-12-31 第二十二次同步（57 提交，重译 11 篇：arm64（部分专家放得下时的 RAM 副本持有说明改写）、configuration/adapters（带适配器请求不用最快路径的限定：改变被路由专家或 DeltaNet 投影；控制向量不改）、configuration/index（conversation-cache-eviction 覆盖 RAM 与磁盘缓存）、model-file/museglimmer（STQ 选入扩展到 DFlash 2 起草器 51 个稠密 GEMM 投影、主干格式独立、4 KiB 对齐 slab）、models/mistral5（卡本身把全常驻窗口计入控制台专家图）、models/museglimmer（--kv-resident auto 依次试 4,096/2,048/1,024 取最大可容分块；STQ 包两卡拆分与 NVFP4 同宽）、models/qwen36-35b-a3b（无 mtp.* 时接受缺失/零 mtp_num_hidden_layers）、models/qwen4-35b-a3b（DFlash 2 富余行验证扩到 INT8 或 NVFP4 缓存）、precision/deepseek41（Engram 反量化提示词暂存于 GPU、解码于主机、逐位精确）、precision/museglimmer（新增"STQ DFlash 2 起草器"节）、running（park 先归还映射专家视图页、磁盘淘汰按 value、新增 CUresult 100 唤醒失败段）；community/runs JSON 与 schema.json 跳过；v0.12.0 仍为最新发布，用户 PR #2903 版本徽标已被上游合并）</span></p>
     <p class="links">
       <a href="https://github.com/toneywoo/basalt/tree/cn/docs-cn">📖 中文译文（cn 分支）</a>
       <a href="https://github.com/toneywoo/basalt/blob/cn/docs-cn/INDEX.md">索引与约定</a>
@@ -84,7 +84,7 @@
   <div class="card">
     <h3><a href="https://github.com/mostlygeek/llama-swap">llama-swap</a> <span class="license meta">· <a href="https://github.com/mostlygeek/llama-swap">上游</a> · MIT · 6.5k stars</span></h3>
     <p class="meta">本地 AI 服务器的可靠模型切换器。每日发版。</p>
-    <p><span class="tag">docs-cn/ 共 45 个文件（43 篇译文）</span><span class="tag">最新基线 2f6b676 · 2026-12-30 第三次同步（上游 2 提交：playground 长下拉滚动与 LoRA 搜索 #1580、流式读取 token usage #1581；文档变动仅 development/upstream-compat.md 属跳过清单，无重译；分支已对齐至 2f6b676）</span></p>
+    <p><span class="tag">docs-cn/ 共 45 个文件（43 篇译文）</span><span class="tag">最新基线 3a2f487 · 2026-12-31 第四次同步（上游 1 提交：config 在端口迁移时保持缓存能力 #1587，纯代码；docs 零变动，无重译、头注基线保留原值；分支已对齐至 3a2f487）</span></p>
     <p class="links">
       <a href="https://github.com/toneywoo/llama-swap/tree/cn/docs-cn">📖 中文译文（cn 分支）</a>
       <a href="https://github.com/toneywoo/llama-swap/blob/cn/docs-cn/INDEX.md">索引与约定</a>
@@ -95,7 +95,7 @@
   <div class="card">
     <h3><a href="https://github.com/ggml-org/llama.cpp">llama.cpp</a> <span class="license meta">· <a href="https://github.com/ggml-org/llama.cpp">上游</a> · MIT · 139k stars</span></h3>
     <p class="meta">C/C++ LLM 推理的事实标准。上游极活跃（约 29 提交/天、每日 release），但用户文档长期稳定。</p>
-    <p><span class="tag">docs-cn/ 共 19 个文件（17 篇译文）</span><span class="tag">基线 f72d445ad · 2026-12-30 第十五次同步（7 提交，文档变动仅 backend/OPENVINO.md（随 openvino 修复与性能改进 #36281）属跳过清单，无重译）</span></p>
+    <p><span class="tag">docs-cn/ 共 19 个文件（17 篇译文）</span><span class="tag">基线 12994e6f6 · 2026-12-31 第十六次同步（35 提交，重译 3 篇：moe-cache（集成 GPU 上 --load-mode 共享 RAM 的 mmap 选择与 --moe-cache-mib 扣减说明）、ops（HRX 列四行状态更新：MUL_MAT_HADAMARD 等 ❌→🟡、MUL_MAT_PREC_SRC1_BF16_SRC0 与 _F32 ❌→✅，随 #34823）、speculative（新增"HY4 Flash DFly2（draft-dfly）"节：HY4 Flash 目标 + AngelSlim DFly2 边车、导出与 server 命令、默认五提议）；backend/SYCL.md 属跳过清单、ops/HRX.csv 为数据文件）</span></p>
     <p class="links">
       <a href="https://github.com/toneywoo/llama.cpp/tree/cn/docs-cn">📖 中文译文（cn 分支）</a>
       <a href="https://github.com/toneywoo/llama.cpp/blob/cn/docs-cn/INDEX.md">索引与约定</a>
@@ -105,8 +105,8 @@
 
   <div class="card">
     <h3><a href="https://github.com/Niko1221/Strata">Strata</a> <span class="license meta">· <a href="https://github.com/Niko1221/Strata">上游</a> · MIT · 61k stars</span></h3>
-    <p class="meta">让大模型跑在任意消费级硬件上的推理栈（llama.cpp 系）。历史上游极活跃，最新发布 0.2.46。</p>
-    <p><span class="tag">docs-cn/ 共 56 篇（面向用户文档全译）</span><span class="tag">基线 60ae5d102 · 0.2.46 · 2026-12-30 同步（Control 引擎 0.1.98，19 提交，重译 9 篇：版本号与安装器文件名 0.2.45→0.2.46 散见 9 篇（AI_REFERENCE 另 Control/引擎 0.1.97→0.1.98）；DETAILS.md 属跳过清单未译、根 README.md 不在译本范围、AMD_HIP 的 0.2.45 退役历史陈述与 CAPABILITIES 的 v0.2.45（上游未重跑生成器）保持不动与上游一致；前批 EXPERTDEC.md 与 DETERMINISM.md 已经用户拍板新译入镜像；hy4-flash/ 与 lang/ 扩围明确不做）</span></p>
+    <p class="meta">让大模型跑在任意消费级硬件上的推理栈（llama.cpp 系）。历史上游极活跃，最新发布 0.2.47。</p>
+    <p><span class="tag">docs-cn/ 共 56 篇（面向用户文档全译）</span><span class="tag">基线 03bfd7fa6 · 0.2.47 · 2026-12-31 同步（Control 与引擎 0.1.99，176 提交，重译 11 篇：版本号 0.2.46→0.2.47 散见 9 篇（AI_REFERENCE 另 0.1.98→0.1.99）、AMD_HIP"0.2.45 退役"历史陈述保留；CAPABILITIES 版本清单按上游重跑生成器改写；NEMOCHONK 新增 DGX Spark（GB10）121a-real 构建 ncx 段（原生指令解包成对 MXFP4 专家权重、通用构建用可移植解包器）；DETAILS.md、BATCHING.md、release.json、lang/、hy4-flash/、根 README.md 属跳过清单；前批 EXPERTDEC.md 与 DETERMINISM.md 已经用户拍板新译入镜像）</span></p>
     <p class="links">
       <a href="https://github.com/toneywoo/Strata/tree/cn/docs-cn">📖 中文译文（cn 分支）</a>
       <a href="https://github.com/toneywoo/Strata/blob/cn/docs-cn/INDEX.md">索引与约定</a>
@@ -117,7 +117,7 @@
   <div class="card">
     <h3><a href="https://github.com/magnitudedev/magnitude">Magnitude</a> <span class="license meta">· <a href="https://github.com/magnitudedev/magnitude">上游</a> · Apache-2.0 · 18.2k stars</span></h3>
     <p class="meta">开源推理引擎：把模型铺在 GPU / 内存 / SSD 三层介质上，YC S25。上游极活跃，发布常一天数版。</p>
-    <p><span class="tag">docs-cn/ 共 30 个文件（28 篇译文，首批全译完成）</span><span class="tag">基线 49f252d · 2026-12-30 第一次同步（309 提交，重译 5 篇 mdx：简介、CLI 参考、配置文件、硬件、macOS 安装）；同日第二次跟踪：上游 11 提交、docs/ 零变动无重译，fork main 已对齐 0e9dec6e6</span></p>
+    <p><span class="tag">docs-cn/ 共 30 个文件（28 篇译文，首批全译完成）</span><span class="tag">基线 49f252d · 2026-12-30 第一次同步（309 提交，重译 5 篇 mdx：简介、CLI 参考、配置文件、硬件、macOS 安装）；随后第二、三次跟踪（12-30/12-31）：上游共 +44 提交、docs/ 零变动无重译，fork main 已对齐 1691bf504</span></p>
     <p class="links">
       <a href="https://github.com/toneywoo/magnitude/tree/cn/docs-cn">📖 中文译文（cn 分支）</a>
       <a href="https://github.com/toneywoo/magnitude/blob/cn/docs-cn/INDEX.md">索引与约定</a>
@@ -129,7 +129,7 @@
   <div class="card">
     <h3><a href="https://github.com/armbian/documentation">Armbian Documentation</a> <span class="license meta">· <a href="https://github.com/armbian/documentation">上游</a> · GPL-3.0 · 237 stars</span></h3>
     <p class="meta">Armbian（单板计算机 Linux 系统）官方文档站 docs.armbian.com 的源码（MkDocs Material）。非推理项目，因中文文档稀缺应需求全量收录。</p>
-    <p><span class="tag">docs-cn/ 共 181 篇全译</span><span class="tag">基线 54317b21 · 2026-12-30 第二次同步（1 个 CI 提交，3 篇代码围栏语言标签同步：config/kernel、config/storage、software/proxmox-ve）；前批 26 提交重译 17 篇（常规 12 + status 快照 5：boards 83 板/78 运行、board-tests 85 板、build-machinery 359/240、download-images 2495 资产、package-repository 时间）</span></p>
+    <p><span class="tag">docs-cn/ 共 181 篇全译</span><span class="tag">基线 7078ced2 · 2026-12-31 第三次同步（2 个提交，2 篇 status 快照各改 1 行：build-machinery runner 在线数 240→304、package-repository 生成时间戳 2026-12-30 13:24 UTC；数据行逐字保留、仅 prose/计数行按既有译文映射更新）；前批 54317b21：第二次同步</span></p>
     <p class="links">
       <a href="https://github.com/toneywoo/documentation/tree/cn/docs-cn">📖 中文译文（cn 分支）</a>
       <a href="https://github.com/toneywoo/documentation/blob/cn/docs-cn/INDEX.md">索引与约定</a>
@@ -153,7 +153,7 @@
   <div class="card">
     <h3><a href="https://github.com/alesha-pro/llm.asm">llm.asm</a> <span class="license meta">· <a href="https://github.com/alesha-pro/llm.asm">上游</a> · MIT · 9.9k stars</span> <span class="tag">仅跟踪 · 未翻译</span></h3>
     <p class="meta">2026-11-25 创建即爆红的纯汇编项目：UEFI Ring-0 裸机「AI 操作系统」，零 Linux / CUDA / 驱动 / libc，纯 x86-64 NASM + 手汇编 Ampere SASS；自称单张 RTX 3090 跑 Qwen4-35B-A3B（150 tok/s、64K 上下文、22GB 显存），内置 Tiny C 编译器让模型实时写码热重载。另有 7 个模块（纯汇编 CPU 推理、裸机 OS、训练器、hypervisor、eBPF 守卫等）。所有性能数字为 repo 自称、无第三方验证；文档以性能表与模块 README 为主、日更且无稳定结构，故只跟踪进展、不做翻译。</p>
-    <p><span class="tag">2026-12-13 首次观察</span><span class="tag">2026-12-30 观察：9872 stars，新提交含 gfx1032 DP4A 等</span><span class="tag">无 release · 滚动开发</span></p>
+    <p><span class="tag">2026-12-13 首次观察</span><span class="tag">2026-12-30 观察：9872 stars，新提交含 gfx1032 DP4A 等</span><span class="tag">2026-12-31 观察：9986 stars，新提交含 sm86 Continuous Batching（#685）、navi23 裸机支持等</span><span class="tag">无 release · 滚动开发</span></p>
     <p class="links">
       <a href="https://github.com/alesha-pro/llm.asm">📖 上游仓库</a>
     </p>
@@ -170,7 +170,7 @@
 </section>
 
 <footer>
-  <p>维护者：<a href="https://github.com/toneywoo">toneywoo</a> · 页面最后更新：2026-12-30 · 本仓库仅含此介绍页，译文分布在上述各 fork 的 cn 分支。</p>
+  <p>维护者：<a href="https://github.com/toneywoo">toneywoo</a> · 页面最后更新：2026-12-31 · 本仓库仅含此介绍页，译文分布在上述各 fork 的 cn 分支。</p>
 </footer>
 
 </div>
