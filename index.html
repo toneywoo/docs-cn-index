@@ -73,7 +73,7 @@
   <div class="card">
     <h3><a href="https://github.com/jesdga95/basalt">basalt</a> <span class="license meta">· <a href="https://github.com/jesdga95/basalt">上游</a> · MIT · 6.4k stars</span></h3>
     <p class="meta">面向 NVIDIA Blackwell 优化的本地推理引擎（Python/CUDA）。上游极活跃，约 125 提交/天。</p>
-    <p><span class="tag">docs-cn/ 共 80 篇</span><span class="tag">最新基线 c3500f696 · 2026-12-31 第二十二次同步（57 提交，重译 11 篇：arm64（部分专家放得下时的 RAM 副本持有说明改写）、configuration/adapters（带适配器请求不用最快路径的限定：改变被路由专家或 DeltaNet 投影；控制向量不改）、configuration/index（conversation-cache-eviction 覆盖 RAM 与磁盘缓存）、model-file/museglimmer（STQ 选入扩展到 DFlash 2 起草器 51 个稠密 GEMM 投影、主干格式独立、4 KiB 对齐 slab）、models/mistral5（卡本身把全常驻窗口计入控制台专家图）、models/museglimmer（--kv-resident auto 依次试 4,096/2,048/1,024 取最大可容分块；STQ 包两卡拆分与 NVFP4 同宽）、models/qwen36-35b-a3b（无 mtp.* 时接受缺失/零 mtp_num_hidden_layers）、models/qwen4-35b-a3b（DFlash 2 富余行验证扩到 INT8 或 NVFP4 缓存）、precision/deepseek41（Engram 反量化提示词暂存于 GPU、解码于主机、逐位精确）、precision/museglimmer（新增"STQ DFlash 2 起草器"节）、running（park 先归还映射专家视图页、磁盘淘汰按 value、新增 CUresult 100 唤醒失败段）；community/runs JSON 与 schema.json 跳过；v0.12.0 仍为最新发布，用户 PR #2903 版本徽标已被上游合并）</span></p>
+    <p><span class="tag">docs-cn/ 共 80 篇</span><span class="tag">最新基线 cf67a3652 · 2027-01-02 第二十三次同步（586 提交、无新 release（v0.12.0 仍为最新发布）；重译 39 篇：api（tool_search 发现工具扩展、token-id 分块携带一张图像、新增"输出上限"节）、architecture 四篇（batching 后缀跳草稿与 batch check 扩写、continuous 短请求超车与伴读表行改写、multi-gpu DeepSeek 9 卡行、serving"恢复的对话缓冲"节重写）、arm64（同步拷贝条）、community-automerge（速度带比较改写）、community（ssd_experts 行）、configuration 八篇（adapters 六模型支持面与"聊天的自动选择"节、documents 图像超限规则/PDF 批注/搜索结果节/Office 上限、examples Glimmer 16 GB Windows 节、gpus host 行与 reclaim 扩写、index 新增 max-output-tokens/thinking-loop-tokens 与 kv 大改写、models elastic_kv_ceiling、sampling 思考段重复、diagnostics plan-reclaim-mib）、console（输入时的检查）、metrics（解码窗口池加总）、model-file（替换 Qwen n-gram 表节）、models 八篇（deepseek41 CPU 副本/九卡/STQ 预拷贝、gemma4 提示词分块、glm-5-3-flash 能力否定句、hy4-flash 宿主 KV、index 九卡对照、mistral5 TP2 96 行/主机 KV/工具流式、museglimmer 槽/起草器/聊天节改写、qwen38-27b 投机采样、qwen4 kv-disk 流式与长上下文抽取检查）、platforms（FFmpeg 扩写与文件专家读取绕过缓存）、precision 九篇（deepseek41 新增"1214 提示词规划器"整节/MXFP4 扩展/finish_reading_hybrid/磁盘溢出路由、gemma4、mistral5 序列并行 prefill 实测、museglimmer 解码注意力分块新节、quality 磁盘溢出改写、qwen38-27b、qwen38-flash-next GDN 与磁盘溢出、qwen4-prefill STQ PAIR1 融合提示词路径新节、qwen4 SSD 感知 route-tail-skip 新节）、running（/sleep wait_s、/v1/vram 副本池、peer-exclusive 与 45% 上限出借区）；community/runs JSON 与 schema.json、models.json 跳过；token 审计全落地；用户 PR #2903 版本徽标已被上游合并）</span></p>
     <p class="links">
       <a href="https://github.com/toneywoo/basalt/tree/cn/docs-cn">📖 中文译文（cn 分支）</a>
       <a href="https://github.com/toneywoo/basalt/blob/cn/docs-cn/INDEX.md">索引与约定</a>
@@ -84,7 +84,7 @@
   <div class="card">
     <h3><a href="https://github.com/mostlygeek/llama-swap">llama-swap</a> <span class="license meta">· <a href="https://github.com/mostlygeek/llama-swap">上游</a> · MIT · 6.5k stars</span></h3>
     <p class="meta">本地 AI 服务器的可靠模型切换器。每日发版。</p>
-    <p><span class="tag">docs-cn/ 共 45 个文件（43 篇译文）</span><span class="tag">最新基线 3a2f487 · 2026-12-31 第四次同步（上游 1 提交：config 在端口迁移时保持缓存能力 #1587，纯代码；docs 零变动，无重译、头注基线保留原值；分支已对齐至 3a2f487）</span></p>
+    <p><span class="tag">docs-cn/ 共 45 个文件（43 篇译文）</span><span class="tag">最新基线 3f2ad63 · 2027-01-02 第五次同步（上游 5 提交、v288 发布；3 篇 kb 重译、头注基线更新：v1-videos（Activity 页任务行段）、remote-peers（catalog.disabled bullet）、observability-storage-and-activity（"任务状态与结果"节）；changelog v288 属跳过清单；分支已对齐至 3f2ad63）</span></p>
     <p class="links">
       <a href="https://github.com/toneywoo/llama-swap/tree/cn/docs-cn">📖 中文译文（cn 分支）</a>
       <a href="https://github.com/toneywoo/llama-swap/blob/cn/docs-cn/INDEX.md">索引与约定</a>
@@ -95,7 +95,7 @@
   <div class="card">
     <h3><a href="https://github.com/ggml-org/llama.cpp">llama.cpp</a> <span class="license meta">· <a href="https://github.com/ggml-org/llama.cpp">上游</a> · MIT · 139k stars</span></h3>
     <p class="meta">C/C++ LLM 推理的事实标准。上游极活跃（约 29 提交/天、每日 release），但用户文档长期稳定。</p>
-    <p><span class="tag">docs-cn/ 共 19 个文件（17 篇译文）</span><span class="tag">基线 12994e6f6 · 2026-12-31 第十六次同步（35 提交，重译 3 篇：moe-cache（集成 GPU 上 --load-mode 共享 RAM 的 mmap 选择与 --moe-cache-mib 扣减说明）、ops（HRX 列四行状态更新：MUL_MAT_HADAMARD 等 ❌→🟡、MUL_MAT_PREC_SRC1_BF16_SRC0 与 _F32 ❌→✅，随 #34823）、speculative（新增"HY4 Flash DFly2（draft-dfly）"节：HY4 Flash 目标 + AngelSlim DFly2 边车、导出与 server 命令、默认五提议）；backend/SYCL.md 属跳过清单、ops/HRX.csv 为数据文件）</span></p>
+    <p><span class="tag">docs-cn/ 共 19 个文件（17 篇译文）</span><span class="tag">基线 c27251e0b · 2027-01-02 第十七次同步（50 提交，重译 3 篇、头注基线更新：moe-cache（图内查找段扩到 Vulkan 后端、新增"带 CPU 份额且用 Vulkan 后端时查找留在主存上"句）、ops（SUM 行 Vulkan 列 🟡→✅，数据行逐字）、speculative（HY4 Flash DFly2 节删一句）；ops/Vulkan.csv 属数据文件不入镜像）</span></p>
     <p class="links">
       <a href="https://github.com/toneywoo/llama.cpp/tree/cn/docs-cn">📖 中文译文（cn 分支）</a>
       <a href="https://github.com/toneywoo/llama.cpp/blob/cn/docs-cn/INDEX.md">索引与约定</a>
@@ -105,8 +105,8 @@
 
   <div class="card">
     <h3><a href="https://github.com/Niko1221/Strata">Strata</a> <span class="license meta">· <a href="https://github.com/Niko1221/Strata">上游</a> · MIT · 61k stars</span></h3>
-    <p class="meta">让大模型跑在任意消费级硬件上的推理栈（llama.cpp 系）。历史上游极活跃，最新发布 0.2.47。</p>
-    <p><span class="tag">docs-cn/ 共 56 篇（面向用户文档全译）</span><span class="tag">基线 03bfd7fa6 · 0.2.47 · 2026-12-31 同步（Control 与引擎 0.1.99，176 提交，重译 11 篇：版本号 0.2.46→0.2.47 散见 9 篇（AI_REFERENCE 另 0.1.98→0.1.99）、AMD_HIP"0.2.45 退役"历史陈述保留；CAPABILITIES 版本清单按上游重跑生成器改写；NEMOCHONK 新增 DGX Spark（GB10）121a-real 构建 ncx 段（原生指令解包成对 MXFP4 专家权重、通用构建用可移植解包器）；DETAILS.md、BATCHING.md、release.json、lang/、hy4-flash/、根 README.md 属跳过清单；前批 EXPERTDEC.md 与 DETERMINISM.md 已经用户拍板新译入镜像）</span></p>
+    <p class="meta">让大模型跑在任意消费级硬件上的推理栈（llama.cpp 系）。历史上游极活跃，最新发布 0.2.49。</p>
+    <p><span class="tag">docs-cn/ 共 57 篇（面向用户文档全译）</span><span class="tag">基线 3a78c82f1 · 0.2.49 · 2027-01-02 同步（Control 0.1.101，528 提交，重译 20 篇 + 新译 1 篇：MUSE_GLIMMER.md 新译入镜像（约 200 行）、NEMOCHONK_SM75_OPT.md 不入镜像；版本号 0.2.47→0.2.49 散见 9 篇（AI_REFERENCE 另 0.1.99→0.1.101）、AMD_HIP"0.2.45 退役"等历史事实未动；SETTINGS 两表重建与上游一致；token 审计 0 缺失；VRAM_ELASTIC.md 在上游清单中但镜像从未有译文、本轮未新译；DETAILS.md、BATCHING.md、release.json、lang/、hy4-flash/、根 README.md 属跳过清单；前批 EXPERTDEC.md 与 DETERMINISM.md 已经用户拍板新译入镜像）</span></p>
     <p class="links">
       <a href="https://github.com/toneywoo/Strata/tree/cn/docs-cn">📖 中文译文（cn 分支）</a>
       <a href="https://github.com/toneywoo/Strata/blob/cn/docs-cn/INDEX.md">索引与约定</a>
@@ -117,7 +117,7 @@
   <div class="card">
     <h3><a href="https://github.com/magnitudedev/magnitude">Magnitude</a> <span class="license meta">· <a href="https://github.com/magnitudedev/magnitude">上游</a> · Apache-2.0 · 18.2k stars</span></h3>
     <p class="meta">开源推理引擎：把模型铺在 GPU / 内存 / SSD 三层介质上，YC S25。上游极活跃，发布常一天数版。</p>
-    <p><span class="tag">docs-cn/ 共 30 个文件（28 篇译文，首批全译完成）</span><span class="tag">基线 49f252d · 2026-12-30 第一次同步（309 提交，重译 5 篇 mdx：简介、CLI 参考、配置文件、硬件、macOS 安装）；随后第二、三次跟踪（12-30/12-31）：上游共 +44 提交、docs/ 零变动无重译，fork main 已对齐 1691bf504</span></p>
+    <p><span class="tag">docs-cn/ 共 30 个文件（28 篇译文，首批全译完成）</span><span class="tag">基线 49f252d · 2026-12-30 第一次同步（309 提交，重译 5 篇 mdx：简介、CLI 参考、配置文件、硬件、macOS 安装）；随后第二、三次跟踪（12-30/12-31）：上游共 +44 提交、docs/ 零变动无重译；2027-01-02 第四次跟踪：上游 +74 提交（tip 98ecb667a）、docs/ 与根 README 零变动无重译（镜像范围＝docs/ 的 .mdx），cn 不变（40fe4f8a2），fork main 已对齐 98ecb667a</span></p>
     <p class="links">
       <a href="https://github.com/toneywoo/magnitude/tree/cn/docs-cn">📖 中文译文（cn 分支）</a>
       <a href="https://github.com/toneywoo/magnitude/blob/cn/docs-cn/INDEX.md">索引与约定</a>
@@ -129,7 +129,7 @@
   <div class="card">
     <h3><a href="https://github.com/armbian/documentation">Armbian Documentation</a> <span class="license meta">· <a href="https://github.com/armbian/documentation">上游</a> · GPL-3.0 · 237 stars</span></h3>
     <p class="meta">Armbian（单板计算机 Linux 系统）官方文档站 docs.armbian.com 的源码（MkDocs Material）。非推理项目，因中文文档稀缺应需求全量收录。</p>
-    <p><span class="tag">docs-cn/ 共 181 篇全译</span><span class="tag">基线 7078ced2 · 2026-12-31 第三次同步（2 个提交，2 篇 status 快照各改 1 行：build-machinery runner 在线数 240→304、package-repository 生成时间戳 2026-12-30 13:24 UTC；数据行逐字保留、仅 prose/计数行按既有译文映射更新）；前批 54317b21：第二次同步</span></p>
+    <p><span class="tag">docs-cn/ 共 181 篇全译</span><span class="tag">基线 f9784730 · 2027-01-02 第四次同步（5 个提交均 CI 自动更新（#1935-#1940）；重译 3 篇 status 快照：build-machinery runner 在线数 304→240、download-images（来源行生成于 2026-12-31、概览表重排、发布线 26.11.12/26.11.11/26.11.3、"没有视频输出的板子的桌面镜像"整节替换（7 块板子））、package-repository（报告节 154 行重建：生成时间 2027-01-01、发布线 26.11.13、105 个家族中 56 个落后）；数据行逐字保留、仅 prose/计数行按既有译文映射更新）；前批 7078ced2：第三次同步</span></p>
     <p class="links">
       <a href="https://github.com/toneywoo/documentation/tree/cn/docs-cn">📖 中文译文（cn 分支）</a>
       <a href="https://github.com/toneywoo/documentation/blob/cn/docs-cn/INDEX.md">索引与约定</a>
@@ -170,7 +170,7 @@
 </section>
 
 <footer>
-  <p>维护者：<a href="https://github.com/toneywoo">toneywoo</a> · 页面最后更新：2026-12-31 · 本仓库仅含此介绍页，译文分布在上述各 fork 的 cn 分支。</p>
+  <p>维护者：<a href="https://github.com/toneywoo">toneywoo</a> · 页面最后更新：2027-01-02 · 本仓库仅含此介绍页，译文分布在上述各 fork 的 cn 分支。</p>
 </footer>
 
 </div>
